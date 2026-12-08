@@ -1,0 +1,90 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  background-color: #f4f5f7;
+  color: #263445;
+}
+
+.card {
+  max-width: 900px;
+  margin: auto;
+  padding: 25px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+#title {
+  text-align: center;
+  font-size: 28px;
+  color: #263445;
+  margin-bottom: 5px;
+}
+
+#subtitle {
+  text-align: center;
+  color: #52606d;
+  margin-bottom: 20px;
+}
+
+/* Curseur temporel */
+.controle {
+  text-align: center;
+  margin: 20px 0;
+}
+
+#slider {
+  width: 280px;
+}
+
+#carte {
+  width: 100%;
+  overflow-x: auto;
+}
+
+#carte svg {
+  display: block;
+  margin: auto;
+}
+
+/* Départements */
+.departement {
+  stroke: white;
+  stroke-width: 0.5px;
+}
+
+/* Effet au survol */
+.departement:hover {
+  stroke: #263445;
+  stroke-width: 1.5px;
+}
+
+/* Légende */
+.legende-texte {
+  font-size: 12px;
+  fill: #263445;
+}
+
+/* Tooltip */
+#tooltip {
+  position: absolute;
+  pointer-events: none;
+  background-color: #263445;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  z-index: 100;
+}
+
+/* Message d'erreur */
+.erreur {
+  color: crimson;
+  text-align: center;
+}

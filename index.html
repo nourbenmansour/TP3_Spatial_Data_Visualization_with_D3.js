@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Déchets en déchèterie par département – Carte D3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="card">
+    <h1 id="title">Déchets en déchèterie (DEEE) par département</h1>
+    <p id="subtitle">
+      France métropolitaine, tonnage annuel en tonnes (source : ADEME, SINOË)
+    </p>
+
+    <!-- Curseur -->
+    <div class="controle">
+      <label for="slider">Année : <span id="annee-label">2011</span></label><br>
+      <input id="slider" type="range" value="1" min="0" max="6" step="1">
+    </div>
+
+    <div id="carte"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
