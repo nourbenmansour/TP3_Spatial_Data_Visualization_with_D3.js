@@ -4,7 +4,7 @@ Carte choroplèthe interactive réalisée avec D3.js pour le TP3 de visualisatio
 
 ## Live Demo
 
-[Ouvrir la Live Demo](LIEN_A_INSERER), puis déplacer le curseur pour changer d'année et passer la souris sur un département pour voir son tonnage.
+[Ouvrir la Live Demo]https://nourbenmansour.github.io/TP3_Spatial_Data_Visualization_with_D3.js/, puis déplacer le curseur pour changer d'année et passer la souris sur un département pour voir son tonnage.
 
 ## Features
 
